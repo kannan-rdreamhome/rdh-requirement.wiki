@@ -1,7 +1,8 @@
 Workflows : 
 
 1. Promote : 
-* publish property details in the site
+* publish property details in the site.
+* publish events to subscribers/buyers. 
 * google map locations 
 * Nominate a agent 
 
