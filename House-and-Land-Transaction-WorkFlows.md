@@ -6,6 +6,10 @@ Workflows :
 * google map locations 
 * Nominate a agent 
 
+2. Follow Property:
+* follow a property or show interest. 
+* receive the events related to property 
+
 2. Deal : 
 * Share details of each other.
 * Legal check.
@@ -16,3 +20,4 @@ Workflows :
 3. Negotiate : 
 * Ask for price. 
 * Finalise deal. 
+
